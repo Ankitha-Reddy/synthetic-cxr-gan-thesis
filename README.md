@@ -78,4 +78,4 @@ This work was carried out at the Pattern Recognition Lab (Informatik 5), FAU Erl
 
 ## License
 
-Add a license (e.g., MIT) here before publishing, if you're comfortable making the code publicly reusable.
+MIT
